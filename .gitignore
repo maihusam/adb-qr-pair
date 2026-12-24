@@ -1,0 +1,30 @@
+# Build output (recreate with build.ps1)
+*.exe
+*.dll
+*.pdb
+bin/
+obj/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Editors and IDEs
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.swp
+*~
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Local settings and secrets
+.env
+.env.*
+.claude/settings.local.json
